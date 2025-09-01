@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <s><link rel="stylesheet" href="style.css"></s>
+</head>
+<body>
+     <div class="quiz-container">
+        <h1>JavaScript</h1>
+        <h1>Question <span id="currentQuestionNo"></span>/<span id="totalQuestionNumber"></span></h1>
+        <h3 id="displayQuestion"></h3>
+        <div id="displayOptions"></div>
+
+        <div>
+            <button onclick="prevQuestion()">Previous</button>
+            <button onclick="nextQuestion()">Next</button>
+        </div>
+
+        <h1 id="timerDisplay"></h1>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
